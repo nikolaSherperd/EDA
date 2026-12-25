@@ -1,6 +1,6 @@
 # Titanic Exploratory Data Analysis
 
-This project explores the Titanic passenger dataset and compares factors associated with passenger survival. The analysis is contained in `data(2).ipynb` and uses the 891-passenger `train.csv` dataset.
+This project explores the Titanic passenger dataset and compares factors associated with passenger survival. The analysis is contained in `titanic_eda.ipynb` and uses the 891-passenger `train.csv` dataset.
 
 ## Key Findings
 
@@ -33,7 +33,7 @@ The notebook covers:
 
 ## Project Files
 
-- `data(2).ipynb` - Main Jupyter notebook containing the EDA and logistic regression.
+- `titanic_eda.ipynb` - Main Jupyter notebook containing the EDA and logistic regression.
 - `train.csv` - Titanic passenger training data.
 - `images/` - Exported analysis charts.
 - `LICENSE` - Project license.
@@ -48,11 +48,13 @@ The notebook covers:
 
 ## Getting Started
 
-From the project directory, install the Python dependencies and launch Jupyter:
+From the project directory, create a virtual environment, install the Python dependencies, and launch Jupyter:
 
 ```bash
-python -m pip install pandas matplotlib scikit-learn jupyter
-jupyter notebook
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+jupyter lab
 ```
 
-Open `data(2).ipynb` and run the cells in order. Keep `train.csv` in the project directory so the notebook can load it.
+Open `titanic_eda.ipynb` and run the cells in order. Keep `train.csv` in the project directory so the notebook can load it.
